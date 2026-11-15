@@ -277,11 +277,11 @@
         "CookNixvim": "CookNixvim_2"
       },
       "locked": {
-        "lastModified": 1794665860,
-        "narHash": "sha256-5tOuDWuCHHZq46JMFasEgCabp+jPCWJ/A2PbJ07hQGE=",
+        "lastModified": 1794721554,
+        "narHash": "sha256-ikVwJNwecTyn49V+BPFdP9vn9UtQ1FxzGEXFUmKMNlU=",
         "owner": "catty5391",
         "repo": "nixvim",
-        "rev": "3f4f8db15a4c24c5371d14fffd01ec05088916de",
+        "rev": "3d5489c103bd82cf1115de906b7428e06f499391",
         "type": "github"
       },
       "original": {
