@@ -80,6 +80,7 @@
       pstree
       mosh
       man-pages
+      dig
     ]
     ++ (with pkgs-unstable; [
       codex

@@ -277,11 +277,11 @@
         "CookNixvim": "CookNixvim_2"
       },
       "locked": {
-        "lastModified": 1794721554,
-        "narHash": "sha256-ikVwJNwecTyn49V+BPFdP9vn9UtQ1FxzGEXFUmKMNlU=",
+        "lastModified": 1794835051,
+        "narHash": "sha256-0VC2oqd24sLhGQrMw6szP10Ae3FTX6GXUNYacEVB7CQ=",
         "owner": "catty5391",
         "repo": "nixvim",
-        "rev": "3d5489c103bd82cf1115de906b7428e06f499391",
+        "rev": "a2c068969e79ce91ec7ec842a8f4bc2c204eb83b",
         "type": "github"
       },
       "original": {
@@ -338,11 +338,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1789149629,
-        "narHash": "sha256-H6GwaZzZf+4npqv0tph94w9tZddSjFjmQrVsW0z78uk=",
+        "lastModified": 1794890597,
+        "narHash": "sha256-lME2lHoDHAaSHP3/okgiVoJ0icVEvsQH8LeU3We7tcc=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "eaad089433ca2bb662274377d33df3d0e51ef28b",
+        "rev": "04906337b6d53e8bb0eaf0470ae9f070a4d4eb55",
         "type": "github"
       },
       "original": {
