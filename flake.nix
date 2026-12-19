@@ -54,6 +54,7 @@
     CookNixvim.url = "github:Youthdreamer/CookNixvim";
     grub2-themes.url = "github:vinceliuice/grub2-themes";
     my-nixvim.url = "github:catty5391/nixvim";
+    elyoffice.url = "github:ELY-Open-Source/ElyOffice";
   };
 
   outputs = inputs @ {

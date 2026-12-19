@@ -43,6 +43,21 @@
     interactiveShellInit = ''
       bindkey -e
 
+      # 退出 Yazi 时，让当前 Zsh 切换到最后浏览的目录。
+      function y() {
+        local tmp cwd
+        tmp="$(mktemp -t yazi-cwd.XXXXXX)" || return 1
+        {
+          command yazi "$@" --cwd-file="$tmp" || return $?
+          cwd="$(<"$tmp")"
+          if [[ -n "$cwd" && "$cwd" != "$PWD" ]]; then
+            builtin cd -- "$cwd"
+          fi
+        } always {
+          command rm -f -- "$tmp"
+        }
+      }
+
       # 根据历史输入显示灰色建议，按右方向键接受。
       source ${pkgs.zsh-autosuggestions}/share/zsh-autosuggestions/zsh-autosuggestions.zsh
     '';

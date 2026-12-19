@@ -105,10 +105,10 @@
     flavor = "mocha";
   };
 
-  # yazi终端文件管理 主题
+  # Yazi 的 y 函数由 NixOS 在 modules/nixos/zsh.nix 中加载。
   programs.yazi = {
     enable = true;
-    enableZshIntegration = true;
+    enableZshIntegration = false;
   };
 
   # btop系统监控 主题

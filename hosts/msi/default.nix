@@ -9,6 +9,7 @@
     ./develop
   ];
   boot.loader.systemd-boot.enable = false;
+  boot.loader.timeout = 30;
   boot.loader.grub = {
     enable = true;
     efiSupport = true;
