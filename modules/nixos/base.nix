@@ -7,10 +7,8 @@
 }: {
   nix.settings = {
     experimental-features = ["nix-command" "flakes"];
-    substituters = [
-      "https://mirrors.ustc.edu.cn/nix-channels/store?priority=10"
-      "https://cache.nixos.org/?priority=40"
-    ];
+    # NixOS 默认追加官方缓存。
+    substituters = ["https://mirrors.ustc.edu.cn/nix-channels/store?priority=10"];
     trusted-users = ["root" username];
   };
 

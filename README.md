@@ -13,11 +13,20 @@ home/knight/              # knight 的桌面和应用配置
 
 ## 更新当前 NAS
 
+在本仓库根目录执行，构建阶段使用当前用户的 Nix 缓存：
+
 ```bash
-sudo nixos-rebuild switch --flake /etc/nixos#nas-linux
+nixos-rebuild switch --sudo --flake .#nas-linux
 ```
 
-旧的 `#nixos` 选择器暂时保留，方便迁移。
+### Nix 下载代理
+
+`nas-linux` 和 `msi` 共用 `modules/nixos/proxy.nix`。构建前请确保本机的 HTTP 代理
+`http://127.0.0.1:7890` 正在运行。修改 `networking.proxy.default` 即可同步调整
+登录会话和 `nix-daemon` 的 HTTP、HTTPS 代理。用 `systemctl show nix-daemon -p Environment` 检查生效值。
+
+系统优先用中科大镜像，未命中时可用官方缓存。接受 Flake 缓存设置后还会追加
+`nix-community` 和 `cook-nixvim` 两个 Cachix 缓存。
 
 ## 部署新机器
 
