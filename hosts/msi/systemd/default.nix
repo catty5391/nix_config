@@ -1,5 +1,0 @@
-{
-  imports = [
-    ./seu-autologin.nix
-  ];
-}
