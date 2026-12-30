@@ -42,17 +42,13 @@
       flake = false;
     };
 
-    seu-autologin = {
-      url = "git+ssh://git@github.com/catty5391/seu-autologin.git";
-      flake = false;
-    };
-
     llm-agents.url = "github:numtide/llm-agents.nix";
     catppuccin.url = "github:catppuccin/nix/release-26.05";
     CookNixvim.url = "github:Youthdreamer/CookNixvim";
     grub2-themes.url = "github:vinceliuice/grub2-themes";
     my-nixvim.url = "github:catty5391/nixvim";
     elyoffice.url = "github:ELY-Open-Source/ElyOffice";
+    babry.url = "github:kregonia/babry";
   };
 
   outputs = inputs @ {
@@ -63,6 +59,7 @@
     CookNixvim,
     noctalia,
     fcitx5-candlelight,
+    babry,
     ...
   }: let
     username = "knight";

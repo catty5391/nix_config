@@ -2,6 +2,7 @@
   config,
   inputs,
   lib,
+  osConfig,
   pkgs,
   ...
 }: let
@@ -53,7 +54,7 @@
 
   # Retain the upstream binding layout, but run the GTK launchers through
   # wrappers that provide their GI dependencies on NixOS.
-  bindsText = builtins.replaceStrings
+  baseBinds = builtins.replaceStrings
     [
       ''spawn "~/.config/niri/scripts/wallpaper-picker.py";''
       ''spawn "~/.config/niri/scripts/orbit-launcher.py";''
@@ -67,6 +68,28 @@
       ''spawn "nyxniri-scratch-toggle" "kitty";''
     ]
     (builtins.readFile "${upstream}/configs/niri/binds.kdl");
+
+  # Keep Print for Niri screenshots and move window fullscreen off Babry's key.
+  bindsText =
+    if osConfig.programs.babry.enable or false
+    then
+      builtins.replaceStrings
+        [
+          "Mod+Shift+F { fullscreen-window; }"
+          "Mod+Shift+S { screenshot; }"
+        ]
+        [
+          "Mod+Ctrl+F { fullscreen-window; }"
+          (lib.concatStringsSep "\n    " [
+            ''Mod+Shift+S { spawn "babry"; }''
+            ''Mod+Shift+F { spawn "babry" "--screen"; }''
+            ''Mod+Shift+V { spawn "babry" "--pin-clipboard"; }''
+            ''Mod+Alt+Left { spawn "babry" "--nudge" "move" "left" "1"; }''
+            ''Mod+Alt+Down { spawn "babry" "--nudge" "shrink" "down" "10"; }''
+          ])
+        ]
+        baseBinds
+    else baseBinds;
 
   layoutText = builtins.replaceStrings
     [

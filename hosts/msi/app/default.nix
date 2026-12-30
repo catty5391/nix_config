@@ -7,5 +7,6 @@
     ./tusukimi.nix
     ./elyoffice.nix
     ./feishu.nix
+    ./babry.nix
   ];
 }
