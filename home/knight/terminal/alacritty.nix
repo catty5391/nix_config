@@ -1,11 +1,11 @@
-_: {
+{osConfig, ...}: {
   programs.alacritty = {
     enable = true;
   };
 
   programs.alacritty.settings = {
     font = {
-      normal.family = "FiraCode Nerd Font";
+      normal.family = builtins.head osConfig.fonts.fontconfig.defaultFonts.monospace;
       normal.style = "Regular";
       size = 18;
     };

@@ -1,9 +1,9 @@
-_: {
+{osConfig, ...}: {
   programs.ghostty = {
     enable = true;
     systemd.enable = false;
     installBatSyntax = false;
-    settings.font-family = "JetBrainsMono Nerd Font";
+    settings.font-family = builtins.head osConfig.fonts.fontconfig.defaultFonts.monospace;
   };
 
   catppuccin.ghostty = {

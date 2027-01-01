@@ -60,6 +60,8 @@ recent-windows {
 cursor {
     xcursor-theme "Adwaita"
     xcursor-size 24
+    // Keep a stationary pointer from highlighting candidates as Fcitx opens.
+    hide-when-typing
 }
 
 include "__custom__.kdl"

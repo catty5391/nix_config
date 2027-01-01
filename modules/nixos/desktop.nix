@@ -22,6 +22,7 @@ in {
       dejavu_fonts
       nerd-fonts.fira-code
       nerd-fonts.jetbrains-mono
+      maple-mono.NF-CN
       maple-mono.Normal-NF-CN
     ];
     fontconfig = {
@@ -29,7 +30,7 @@ in {
       defaultFonts = {
         serif = ["Noto Sans" "Noto Sans CJK SC"];
         sansSerif = ["Noto Serif" "Noto Serif CJK SC"];
-        monospace = ["Fira Code"];
+        monospace = ["Maple Mono NF CN"];
       };
     };
   };

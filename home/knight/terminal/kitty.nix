@@ -1,8 +1,8 @@
-_: {
+{osConfig, ...}: {
   programs.kitty = {
     enable = true;
     font = {
-      name = "JetBrainsMono Nerd Font";
+      name = builtins.head osConfig.fonts.fontconfig.defaultFonts.monospace;
       size = 18;
     };
     settings = {
@@ -24,7 +24,6 @@ _: {
       confirm_os_window_close 0
       remember_window_size no
       force_ltr_rendering yes
-      disable_ligature
 
       map ctrl+c copy_or_interrupt
       map ctrl+v paste_from_clipboard
